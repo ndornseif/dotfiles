@@ -54,3 +54,9 @@ RPROMPT='%F{#b8a920}[%*]%f'
 export EDITOR=nvim
 export VISUAL=nvim
 export PATH="$HOME/.local/bin:$PATH"
+
+
+# Directories
+hash -d dl=~/Downloads
+hash -d p=~/Projects
+hash -d e=~/eff
