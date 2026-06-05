@@ -18,7 +18,7 @@ promptinit
 
 # Options
 setopt HIST_IGNORE_DUPS
-setopt SHARE_HISTORY
+#setopt SHARE_HISTORY
 setopt INC_APPEND_HISTORY
 setopt EXTENDED_HISTORY
 setopt HIST_VERIFY
